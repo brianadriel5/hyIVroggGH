@@ -1,0 +1,17 @@
+```python
+import random
+
+dice_rolls = []
+
+for i in range(10):
+    roll = random.randint(1, 6)
+    dice_rolls.append(roll)
+
+print("Dice rolls: ", dice_rolls)
+
+total_sum = sum(dice_rolls)
+average = total_sum / len(dice_rolls)
+
+print("Total sum: ", total_sum)
+print("Average roll: ", average)
+```
